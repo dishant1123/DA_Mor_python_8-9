@@ -64,7 +64,7 @@ for  j in range(start,end+1):
 
 # not  give starting  point  then by default  start with 0. 
 """
-for  i in range(100):
+for  i in range(100):  # 100,3
     print(i,end=" ")
 """
 
