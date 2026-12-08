@@ -75,3 +75,4 @@ task : 2 ask user to enter the  number and check its  twin or  not .
             if  sum ==mul :
                 print("twin number")
 """
+
