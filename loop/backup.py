@@ -117,9 +117,26 @@ input  b : 78
 output : 9078
 """
 
-"""a=int(input("enter the value of a : "))
+"""
+a=int(input("enter the value of a : "))
 b=int(input("enter the value of b :"))
 
 print(a,end="")
 print(b)
+""" 
+"""a=int(input("enter the value of a : "))
+b=int(input("enter the value of b :"))
+
+if a>b :
+        print("a is  big")
+if b>a :
+        print("b is  big")
+else :
+        print("a and b are equal")
 """
+
+x = 1
+if x:
+    print("Yes")
+else:
+    print("No")
