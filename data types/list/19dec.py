@@ -64,7 +64,7 @@ task : 8 Write a Python program to get the second smallest number from a list.
 """
 
 """
-task  : 5 take list from user append all element in list and print reverse num in list 
+task  : 9 take list from user append all element in list and print reverse num in list 
  
          input : [121 , 131 , 123 ,145 , 789 ]
          output :  [121,131,321,541,987]
