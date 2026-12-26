@@ -131,6 +131,14 @@ input   : pradeep  90
           harsh    77
 output : {"harsh" :77,"jeet" :78 ,"zuber" :88,"pradeep" :90 ,"mahir" :99}
 
+hint  : 
+d1 ={"pradeep" :90 ,"jeet" :78 ,"mahir" :99,"zuber" :88,"harsh" :77}
+
+result = (sorted(d1.values())  =====>[77,78,88,90,99]
+d2={}
+for i , j in d1.items():   # pradeep 90 
+    for k in result  : # [77,78,88,90,99] 
+        if j == k : 90 ==77
 
 """
 
