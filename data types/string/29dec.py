@@ -48,4 +48,11 @@ input b : full
 output a :fulor 
 output b :coll  
 
-"""
+""" 
+a=input("enter first string : ")  # color 
+b=input("enter second string : ")  # full  
+
+first_string= b[0 :3]+a[3 :]
+second_string= a[0 :3]+b[3 :]
+print("first_string : ",first_string)
+print("second_string :",second_string)
